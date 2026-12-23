@@ -1,13 +1,13 @@
 {
-    "version": "1.32.0",
+    "version": "1.33.0",
     "description": "Standalone Opera VPN client",
     "homepage": "https://github.com/Alexey71/opera-proxy",
     "license": "MIT",
-    "url": "https://github.com/Alexey71/opera-proxy/releases/download/v1.32.0/opera-proxy.windows-amd64.exe#/opera-proxy.exe",
-    "hash": "8da10f16bf46b4f2e8dbe4880cb366037fe6d5ff650991b4a1fc0e9a43f3c466",
+    "url": "https://github.com/Alexey71/opera-proxy/releases/download/v1.33.0/opera-proxy.windows-amd64.exe#/opera-proxy.exe",
+    "hash": "7ac851f4836b5c94e73543e48cf0032987b86ac5c63f98952a81c5a05ddcaf4e",
     "bin": "opera-proxy.exe",
     "checkver": "github",
     "autoupdate": {
-        "url": "https://github.com/Alexey71/opera-proxy/releases/download/v$version/opera-proxy.windows-amd64.exe#/opera-proxy.exe",
+        "url": "https://github.com/Alexey71/opera-proxy/releases/download/v$version/opera-proxy.windows-amd64.exe#/opera-proxy.exe"
     }
 }
