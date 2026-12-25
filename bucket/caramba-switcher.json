@@ -1,0 +1,29 @@
+{
+    "version": "2026.12.24",
+    "description": "Automatic keyboard layout switcher",
+    "homepage": "https://caramba-switcher.com/en/update/",
+    "license": "Proprietary",
+    "url": "https://download.caramba-switcher.com/windows/classic#/CarambaSwitcherClassicSetup-latest.exe",
+    "hash": "d8748715def449f5d5ac4c9a536dec720a588e8d8d7ff66f20053588346c43a7",
+    "bin": [
+        "CarambaSwitcher.exe",
+        [
+            "CarambaSwitcher.exe",
+            "caramba-switcher"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "CarambaSwitcher.exe",
+            "Caramba Switcher"
+        ]
+    ],
+    "innosetup": true,
+    "checkver": {
+        "url": "https://caramba-switcher.com/en/update/",
+        "regex": "version:\"(?<version>[0-9.]+)\"[^\\r\\n]*?download:\"(?<download>https?://[^\"]+)\""
+    },
+    "autoupdate": {
+        "url": "$matchDownload#/CarambaSwitcherClassicSetup-latest.exe"
+    }
+}
