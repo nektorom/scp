@@ -25,9 +25,6 @@
     "innosetup": true,
     "checkver": {
         "url": "https://caramba-switcher.com/en/update/",
-        "regex": "version:\"(?<version>[0-9.]+)\"[^\\r\\n]*?download:\"(?<download>https?://[^\"]+)\""
-    },
-    "autoupdate": {
-        "url": "$matchDownload#/CarambaSwitcherClassicSetup-latest.exe"
+        "regex": "version:\"(?<version>[0-9.]+)\"[^\\r\\n]*?download:\"https?://(?<download>[^\"]+)\""
     }
 }
