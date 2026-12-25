@@ -11,15 +11,14 @@
         "Remove-Item \"$dir\\CarambaSwitcherClassic,$drop.exe\" -Force"
     ],
     "bin": [
-        "CarambaSwitcher.exe",
         [
-            "CarambaSwitcher.exe",
+            "CarambaSwitcherClassic.exe",
             "caramba-switcher"
         ]
     ],
     "shortcuts": [
         [
-            "CarambaSwitcher.exe",
+            "CarambaSwitcherClassic.exe",
             "Caramba Switcher"
         ]
     ],
