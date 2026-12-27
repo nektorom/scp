@@ -1,6 +1,6 @@
 {
     "version": "2026.12.13.1350",
-    "description": "A packet manipulator primarily designed to bypass resource blocks or protocol restrictions, Bundle includes binaries to launch zapret, zapret2, blockcheck, blocheck2.",
+    "description": "A packet manipulator primarily designed to bypass resource blocks or protocol restrictions; The bundle includes binaries to launch zapret (winws), zapret2 (winws2), blockcheck, blockcheck2.",
     "homepage": "https://github.com/bol-van/zapret-win-bundle",
     "license": "MIT",
     "url": "https://github.com/bol-van/zapret-win-bundle/archive/12ca9245f2bac518ad412268e1387698f12e89d5.zip",
@@ -8,7 +8,11 @@
     "extract_dir": "zapret-win-bundle-12ca9245f2bac518ad412268e1387698f12e89d5",
     "bin": [
         "zapret-winws\\winws2.exe",
-        "zapret-winws\\winws.exe"
+        "zapret-winws\\winws.exe",
+        "blockcheck\\blockcheck.cmd",
+        "blockcheck\\blockcheck2.cmd",
+        "blockcheck\\blockcheck-kyber.cmd",
+        "blockcheck\\blockcheck2-kyber.cmd"
     ],
     "checkver": {
         "url": "https://github.com/bol-van/zapret-win-bundle/commits/master.atom",
