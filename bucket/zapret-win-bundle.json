@@ -7,8 +7,8 @@
     "hash": "4f6da3edf39760a0bf90682bc27d2724b1f67a17a9c0428dd1a496e1486cb498",
     "extract_dir": "zapret-win-bundle-12ca9245f2bac518ad412268e1387698f12e89d5",
     "bin": [
-        "zapret-winws\\winws2.exe",
         "zapret-winws\\winws.exe",
+        "zapret-winws\\winws2.exe",
         "blockcheck\\blockcheck.cmd",
         "blockcheck\\blockcheck2.cmd",
         "blockcheck\\blockcheck-kyber.cmd",
