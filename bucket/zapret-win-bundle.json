@@ -1,6 +1,6 @@
 {
     "version": "2026.12.13.1350",
-    "description": "A packet manipulator primarily designed to bypass resource blocks or protocol restrictions; The bundle includes binaries to launch zapret (winws), zapret2 (winws2), blockcheck, blockcheck2.",
+    "description": "A packet manipulator, anti-dpi software; The bundle includes binaries to launch zapret (winws), zapret2 (winws2), blockcheck, blockcheck2.",
     "homepage": "https://github.com/bol-van/zapret-win-bundle",
     "license": "MIT",
     "url": "https://github.com/bol-van/zapret-win-bundle/archive/12ca9245f2bac518ad412268e1387698f12e89d5.zip",
