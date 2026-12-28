@@ -1,0 +1,49 @@
+{
+    "homepage": "http://softwareok.com/?seite=Microsoft/DesktopOK",
+    "description": "DesktopOK - save and restore the positions of the desktop icons",
+    "license": "freeware",
+    "version": "12.91",
+    "architecture": {
+        "64bit": {
+            "url": "http://softwareok.com/Download/DesktopOK_x64.zip",
+            "hash": "44793852674e8e53b6f51c7bb70764922b03162fd2217f4da422da196ab8d28e"
+        },
+        "32bit": {
+            "url": "http://softwareok.com/Download/DesktopOK.zip",
+            "hash": "bb949f08dc491d3fadb78ee99bfe66009adc16c98fa190d8f03d640a5ecf4a22"
+        }
+    },
+    "pre_install": [
+        "Rename-Item \"$dir\\DesktopOK_x64.exe\" \"DesktopOK.exe\" -ErrorAction SilentlyContinue",
+        "if(!(Test-Path \"$persist_dir\\DesktopOK.ini\")) {",
+        "    New-Item \"$dir\\DesktopOK.ini\" -Type File -Force | Out-Null",
+        "}"
+    ],
+    "bin": "DesktopOK.exe",
+    "shortcuts": [
+        [
+            "DesktopOK.exe",
+            "DesktopOK"
+        ]
+    ],
+    "persist": "DesktopOK.ini",
+    "checkver": "DesktopOK ([\\d.]+)",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "http://softwareok.com/Download/DesktopOK_x64.zip",
+                "hash": {
+                    "url": "http://softwareok.com/?Download=DesktopOK",
+                    "find": "DesktopOK_x64\\.zip.+?target=_blank>($sha256)"
+                }
+            },
+            "32bit": {
+                "url": "http://softwareok.com/Download/DesktopOK.zip",
+                "hash": {
+                    "url": "http://softwareok.com/?Download=DesktopOK",
+                    "find": "DesktopOK\\.zip.+?target=_blank>($sha256)"
+                }
+            }
+        }
+    }
+}
