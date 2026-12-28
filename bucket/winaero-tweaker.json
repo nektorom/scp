@@ -1,0 +1,49 @@
+{
+    "version": "1.66.0.0",
+    "description": "Tweaks and hidden settings for power-users for Windows 7/8/8.1/10/11",
+    "homepage": "https://winaerotweaker.com/",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://winaero.com/comment.php?comment.news.1836"
+    },
+    "depends": "innounp",
+    "url": "https://winaerotweaker.com/download/winaerotweaker.zip",
+    "hash": "bddafda5a822fd164a36b1ee0a48d1cb9cc4dbfed8f8e682959ad391f050fe51",
+    "pre_install": [
+        "Remove-Item \"$dir\\SilentSetup.cmd\" -ErrorAction SilentlyContinue",
+        "Get-ChildItem -LiteralPath $dir -Filter '*setup.exe' -File | Rename-Item -NewName 'setup.exe'"
+    ],
+    "installer": {
+        "script": [
+            "$innounp = (Get-Command innounp -CommandType Application -ErrorAction Stop).Source",
+            "$setup = Join-Path $dir 'setup.exe'",
+            "if (!(Test-Path -LiteralPath $setup -PathType Leaf)) { throw 'setup.exe was not found.' }",
+            "$b = 'N0A4IzMlNTgxOSgoNGYtPS83Mlx+YzBkYGBhMjIxZmRlZmM2YmQmMjA4ZmUxODA4ZDQ5NjA2PDpjODlm'",
+            "$p = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String($b))",
+            "& $innounp -x -y \"-d$dir\" \"-p$p\" $setup",
+            "if ($LASTEXITCODE -ne 0) { throw \"innounp failed with exit code $LASTEXITCODE.\" }",
+            "$p = $null",
+            "$appDir = Join-Path $dir '{app}'",
+            "if (!(Test-Path -LiteralPath $appDir -PathType Container)) { throw 'Expected {app} directory was not extracted.' }",
+            "Get-ChildItem -LiteralPath $appDir -Force | Move-Item -Destination $dir -Force",
+            "Remove-Item -LiteralPath $appDir -Recurse -Force",
+            "Remove-Item -LiteralPath (Join-Path $dir 'embedded') -Recurse -Force -ErrorAction SilentlyContinue",
+            "Remove-Item -LiteralPath (Join-Path $dir 'install_script.iss') -Force -ErrorAction SilentlyContinue",
+            "Remove-Item -LiteralPath $setup -Force"
+        ]
+    },
+    "bin": "WinaeroTweaker.exe",
+    "shortcuts": [
+        [
+            "WinaeroTweaker.exe",
+            "Winaero Tweaker"
+        ]
+    ],
+    "checkver": {
+        "url": "https://winaero.com/updates/tweaker.txt",
+        "regex": "^([\\d.]+)"
+    },
+    "autoupdate": {
+        "url": "https://winaerotweaker.com/download/winaerotweaker.zip"
+    }
+}
